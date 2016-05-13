@@ -4,14 +4,13 @@ New features we want now
 
 |Feature|Cost (hrs)|
 |:-------|---:|
-|hide/show dotfiles|?|
-|tree folder view|?|
-|[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)|?|
-|sorting columns|?|
-|hide/show owner/mode columns|?|
-|show "clipboard" contents (copy paste) - would we omit this in our own file browser? |?|
-|drag and drop (makes more sense after tree view)|?|
-|hide/show owner/mode columns|?|
+|**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|
+|hide/show owner/mode columns|8|
+|hide/show dotfiles|8|
+|sorting columns|16|
+|show "clipboard" contents (copy paste) - would we omit this in our own file browser? |24|
+|tree folder view|40|
+|drag and drop (makes more sense after tree view)|40|
 |detail view of file metadata (needs more design/requirements first) |?|
 
 Defects to fix now
@@ -33,6 +32,12 @@ Features too expensive to consider adding to Cloud Commander
 ### Cost of building a new one from scratch
 
 Steps to implement
+
+|Feature|Cost (hrs)|
+|:-------|---:|
+| |?|
+
+
 
 Adding new features
 
