@@ -12,6 +12,7 @@ New features we want now
 |tree folder view|40|
 |drag and drop (makes more sense after tree view)|40|
 |detail view of file metadata (needs more design/requirements first) |?|
+|stop users from uploading very large files and tell them to use sftp instead |?|
 
 Defects to fix now
 
@@ -21,6 +22,8 @@ Defects to fix now
 |~~arrow keys~~|0|
 |new file should warn if you are saving over a preexisting file - or change to touch file?|?|
 |upload robustness (i don't know how to estimate this) |?|
+|large file upload taking too much space in var |?|
+
 
 Features too expensive to consider adding to Cloud Commander
 
@@ -29,13 +32,20 @@ Features too expensive to consider adding to Cloud Commander
 |embed/file picker mode (select a file or directory) |?|
 
 
+
 ### Cost of building a new one from scratch
 
 Steps to implement
 
 |Feature|Cost (hrs)|
 |:-------|---:|
-| |?|
+|Custom sorting to sort directories, keep .. at top |2|
+|Update history to use push state + verify back button updates properly |4|
+|Capture event drag to desktop |2|
+|Capture event drag from desktop to file browser |2|
+|implement file upload for 1 or more files on upload control (with progress bars display - we already did this) |16|
+|implement file upload for 1 or more files on drop to browser |4|
+|implement multi-select multiple files (instead of single files) or use select extension |4|
 
 
 
@@ -53,4 +63,3 @@ Adding new features
 We finish with these features using Cloud Commander and call it 1.0:
 
 We build 2.0 using our own code from scratch in Ruby or Node/CSS/JavaScript after a clear design:
-
