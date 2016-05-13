@@ -1,15 +1,19 @@
 ### Current Cloud Commander
 
-New features we want now
+New features we want now **that we are going to do now**
 
 |Feature|Cost (hrs)|
 |:-------|---:|
 |**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|
 |hide/show owner/mode columns|8|
 |hide/show dotfiles|8|
+|tree folder view|16|
+|show "clipboard" contents (copy paste) - **maybe**? then add the clear clipboard to it too |?|
+
+
+|Feature|Cost (hrs)|
+|:-------|---:|
 |sorting columns|16|
-|show "clipboard" contents (copy paste) - would we omit this in our own file browser? |24|
-|tree folder view|40|
 |drag and drop (makes more sense after tree view)|40|
 |detail view of file metadata (needs more design/requirements first) |?|
 |stop users from uploading very large files and tell them to use sftp instead |?|
