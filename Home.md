@@ -13,6 +13,7 @@ New features we want now
 |drag and drop (makes more sense after tree view)|40|
 |detail view of file metadata (needs more design/requirements first) |?|
 |stop users from uploading very large files and tell them to use sftp instead |?|
+|**total**|**152**|
 
 Defects to fix now
 
