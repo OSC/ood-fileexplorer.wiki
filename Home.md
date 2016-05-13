@@ -100,6 +100,7 @@ Other
 6. Can easily embed the file explore into the dashboard so the dashboard menu is above it
 7. Much less code to manage, all in one place.
 8. Having the ability to embed a file explorer in an app or a file picker in a modal in an app could be a game changer in terms of app usability (imagine a file explorer embeded in the details view of a job in job constructor etc.)
+9. A lot more control over the presentation in the future
 
 ### Proposal
 
