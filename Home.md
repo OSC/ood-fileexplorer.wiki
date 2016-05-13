@@ -44,7 +44,7 @@ Features too expensive to consider adding to Cloud Commander
 
 
 
-### Cost of building a new one from scratch
+### Cost of building a custom solution (v2 - cloud commander without the cruft)
 
 Steps to implement to previous state
 
