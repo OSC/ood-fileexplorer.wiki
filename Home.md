@@ -10,6 +10,7 @@ New features we want now **that we are going to do now**
 |tree folder view|16|
 |show "clipboard" contents (copy paste) - **maybe**? then add the clear clipboard to it too |?|
 
+New features we want
 
 |Feature|Cost (hrs)|
 |:-------|---:|
