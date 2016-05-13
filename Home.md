@@ -14,6 +14,7 @@ New features we want now
 |detail view of file metadata (needs more design/requirements first) |?|
 |stop users from uploading very large files and tell them to use sftp instead |?|
 |modify file permissions (how would we implement this? maybe after hide/show mode column)|?|
+|Open [editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70) in bootstrap modal directly from file explorer |?|
 |**total**|**152**|
 
 Defects to fix now
@@ -44,6 +45,7 @@ Steps to implement to previous state
 
 |Feature|Cost (hrs)|
 |:-------|---:|
+|Rewrite current prototype |4|
 |Custom sorting to sort directories, keep .. at top |2|
 |Update history to use push state + verify back button updates properly |4|
 |Capture event drag to desktop |2|
@@ -84,6 +86,8 @@ Other
 |file picker mode in full screen app (with redir) |16|
 |file browser embeded in other app |16|
 |file picker embeded in bootstrap modal |16| 
+|Open [editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70) in bootstrap modal directly from file explorer |16|
+
 |**total**|**72*|
 
 ### Benefits of rolling our own in the future
@@ -94,10 +98,21 @@ Other
 4. Practically get robust sorting and selection and table styling for free from datatables, asset cache management for free from Rails
 5. Easier to implement white list of directories you can root the file explorer from
 6. Can easily embed the file explore into the dashboard so the dashboard menu is above it
-7. 
+7. Much less code to manage, all in one place.
+8. Having the ability to embed a file explorer in an app or a file picker in a modal in an app could be a game changer in terms of app usability (imagine a file explorer embeded in the details view of a job in job constructor etc.)
 
 ### Proposal
 
 We finish with these features using Cloud Commander and call it 1.0:
 
-We build 2.0 using our own code from scratch in Ruby or Node/CSS/JavaScript after a clear design:
+|Feature|Cost (hrs)|
+|:-------|---:|
+|**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|
+|hide/show owner/mode columns|8|
+|hide/show dotfiles|8|
+|tree folder view (if it is less expensive than this) |40|
+
+The goal would be at the end of May 20th 1.0 is feature complete with no more work to be done on it.
+
+
+We build 2.0 using our own code from scratch in Ruby or Node/CSS/JavaScript after we do a clear design.
