@@ -2,9 +2,10 @@
 
 New features we want now
 
-|Feature|Cost|
+|Feature|Cost (hrs)|
 |:-------|---:|
-|This is a test|4 hrs|
+|Hide/Show Dotfiles|?|
+|Tree Folder View|?|
 
 Defects to fix now
 
