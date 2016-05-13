@@ -13,6 +13,7 @@ New features we want now
 |drag and drop (makes more sense after tree view)|40|
 |detail view of file metadata (needs more design/requirements first) |?|
 |stop users from uploading very large files and tell them to use sftp instead |?|
+|modify file permissions (how would we implement this? maybe after hide/show mode column)|?|
 |**total**|**152**|
 
 Defects to fix now
@@ -30,7 +31,9 @@ Features too expensive to consider adding to Cloud Commander
 
 |Feature|Cost (hrs)|
 |:-------|---:|
-|embed/file picker mode (select a file or directory) |?|
+|file picker mode in full screen app (with redir) |?|
+|file browser embeded in other app |?|
+|file picker embeded in bootstrap modal |?| 
 |finer grained cache management for assets |?|
 
 
@@ -52,29 +55,36 @@ Steps to implement to previous state
 |implement open in terminal when clicking btn |1|
 |implement delete selected files when clicking button |2|
 |implement rename selected file when clicking button |2|
-|**total**|**41**|
+|multi-browser testing and bug fixing |24|
+|clipboard feature? (copy files list to clipboard, paste elsewhere causes copy)|?|
+|**total**|**65** (41+24 testing)|
 
 Adding new features
 
 |Feature|Cost (hrs)|
 |:-------|---:|
 |**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|
-|hide/show owner/mode columns|8|
-|hide/show dotfiles|8|
+|hide/show owner/mode columns|4|
+|hide/show dotfiles|4|
 |~~sorting columns~~|0|
-|stop users from uploading very large files and tell them to use sftp instead |16|
+|stop users from uploading very large files and tell them to use sftp instead |8|
 |tree folder view|24|
 |drag and drop (makes more sense after tree view)|24|
 |detail view of file metadata (needs more design/requirements first) |?|
 |show "clipboard" contents (copy paste) - do we do this? |?|
+|modify file permissions (how would we implement this? maybe after hide/show mode column)|?|
+|**total**|**80**|
 
 
 Other
+
 |Feature|Cost (hrs)|
 |:-------|---:|
 |optionally implement replacement for cloud commander API in Rails or Node (only the API calls used) |24|
-|multi-browser testing and bug fixing |24|
-
+|file picker mode in full screen app (with redir) |16|
+|file browser embeded in other app |16|
+|file picker embeded in bootstrap modal |16| 
+|**total**|**72*|
 
 ### Benefits of rolling our own in the future
 
@@ -82,6 +92,9 @@ Other
 2. We can provide our own backend in the future that gives more information for each file, that can be optimized for our needs
 3. We get the alternate striped rows for free because we would start with datatables or use an actual table
 4. Practically get robust sorting and selection and table styling for free from datatables, asset cache management for free from Rails
+5. Easier to implement white list of directories you can root the file explorer from
+6. Can easily embed the file explore into the dashboard so the dashboard menu is above it
+7. 
 
 ### Proposal
 
