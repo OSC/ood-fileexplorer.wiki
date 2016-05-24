@@ -92,8 +92,7 @@ Other
 |file browser embeded in other app |16|
 |file picker embeded in bootstrap modal |16| 
 |Open [editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70) in bootstrap modal directly from file explorer |16|
-
-|**total**|**72*|
+|**total**|**72**|
 
 ### Benefits of rolling our own in the future
 
