@@ -2,13 +2,13 @@
 
 New features we want now **that we are going to do now**
 
-|Feature|Cost (hrs)|
-|:-------|---:|
-|**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|
-|hide/show owner/mode columns|8|
-|hide/show dotfiles|8|
-|tree folder view|16|
-|show "clipboard" contents (copy paste) - **maybe**? then add the clear clipboard to it too |?|
+|Feature|Estiamted Cost (hrs)|Actual Cost (hrs)|
+|:-------|---:|---:|
+|**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|**?**|
+|hide/show owner/mode columns|8|?|
+|hide/show dotfiles|8|**8+**|
+|tree folder view|16|**32**|
+|show "clipboard" contents (copy paste) - **maybe**? then add the clear clipboard to it too |?|?|
 
 New features we want
 
