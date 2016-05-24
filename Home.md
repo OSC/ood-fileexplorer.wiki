@@ -2,7 +2,7 @@
 
 New features we want now **that we are going to do now**
 
-|Feature|Estiamted Cost (hrs)|Actual Cost (hrs)|
+|Feature|Estimated Cost (hrs)|Actual Cost (hrs)|
 |:-------|---:|---:|
 |**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|**?**|
 |hide/show owner/mode columns|8|?|
@@ -12,7 +12,7 @@ New features we want now **that we are going to do now**
 
 New features we want
 
-|Feature|Cost (hrs)|
+|Feature|Estimated Cost (hrs)|
 |:-------|---:|
 |sorting columns|16|
 |drag and drop (makes more sense after tree view)|40|
@@ -24,7 +24,7 @@ New features we want
 
 Defects to fix now
 
-|Feature|Cost (hrs)|
+|Feature|Estimated Cost (hrs)|
 |:-------|---:|
 |~~select multiple broken~~|0|
 |~~arrow keys~~|0|
@@ -35,7 +35,7 @@ Defects to fix now
 
 Features too expensive to consider adding to Cloud Commander
 
-|Feature|Cost (hrs)|
+|Feature|Estimated Cost (hrs)|
 |:-------|---:|
 |file picker mode in full screen app (with redir) |?|
 |file browser embeded in other app |?|
@@ -48,7 +48,7 @@ Features too expensive to consider adding to Cloud Commander
 
 Steps to implement to previous state
 
-|Feature|Cost (hrs)|
+|Feature|Estimated Cost (hrs)|
 |:-------|---:|
 |Rewrite current prototype |4|
 |Custom sorting to sort directories, keep .. at top |2|
@@ -68,7 +68,7 @@ Steps to implement to previous state
 
 Adding new features
 
-|Feature|Cost (hrs)|
+|Feature|Estimated Cost (hrs)|
 |:-------|---:|
 |**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|
 |hide/show owner/mode columns|4|
@@ -85,7 +85,7 @@ Adding new features
 
 Other
 
-|Feature|Cost (hrs)|
+|Feature|Estimated Cost (hrs)|
 |:-------|---:|
 |optionally implement replacement for cloud commander API in Rails or Node (only the API calls used) |24|
 |file picker mode in full screen app (with redir) |16|
