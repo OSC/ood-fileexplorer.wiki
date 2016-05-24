@@ -4,7 +4,7 @@ New features we want now **that we are going to do now**
 
 |Feature|Estimated Cost (hrs)|Actual Cost (hrs)|
 |:-------|---:|---:|
-|**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|**?**|
+|**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|**12** - more to do|
 |hide/show owner/mode columns|8|?|
 |hide/show dotfiles|8|**8+**|
 |tree folder view|16|**32**|
