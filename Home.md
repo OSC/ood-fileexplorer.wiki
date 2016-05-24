@@ -6,7 +6,7 @@ New features we want now **that we are going to do now**
 |:-------|---:|---:|
 |**[editor](https://github.com/AweSim-OSC/osc-fileexplorer/issues/70)**|16|**12** - more to do|
 |hide/show owner/mode columns|8|?|
-|hide/show dotfiles|8|**8+**|
+|hide/show dotfiles|8|**8+** - more to do|
 |tree folder view|16|**32**|
 |show "clipboard" contents (copy paste) - **maybe**? then add the clear clipboard to it too |?|?|
 
