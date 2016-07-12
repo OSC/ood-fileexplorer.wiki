@@ -116,8 +116,3 @@ We finish with these features using Cloud Commander and call it 1.0:
 |hide/show owner/mode columns|8|
 |hide/show dotfiles|8|
 |tree folder view (if it is less expensive than this) |40|
-
-The goal would be at the end of May 20th 1.0 is feature complete with no more work to be done on it.
-
-
-We build 2.0 using our own code from scratch in Ruby or Node/CSS/JavaScript after we do a clear design.
