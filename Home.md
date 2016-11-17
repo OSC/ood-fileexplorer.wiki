@@ -27,6 +27,19 @@ $ touch tmp/restart.txt
 
 A `sudo` user will then need to copy this folder to the production environment.
 
+## OSC Deployment directions - updating a deployed instance
+
+When updating a deployed instance of the file explorer - you will have already check out a tag:
+
+```
+$ cd /nfs/01/wiag/PZS0645/ood/apps/sys/files
+$ git fetch
+$ git checkout v1.2.0 # checkout lastest tag
+$ rm -rf node_modules
+$ scl enable nodejs010 -- npm install
+$ touch tmp/restart.txt
+```
+
 
 ## Development notes
 
