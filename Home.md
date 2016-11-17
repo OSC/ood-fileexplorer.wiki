@@ -9,7 +9,7 @@ $ git checkout v1.2.0 # or whatever the lastest release tag is
 $ touch .env
 ```
 
-Rename the `.env.ondemand` file to `.env` and modify paths for the following environment variables with appropriate values.
+Rename the `.env.example` file to `.env` and modify paths for the following environment variables with appropriate values.
 
 ```
 # The uri path to the ood-fileeditor app (if installed)
