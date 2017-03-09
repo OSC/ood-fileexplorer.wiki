@@ -9,7 +9,7 @@ Then `git checkout` the latest commit of the ood-fileexplorer master and update 
 ```bash
 rm npm-shrinkwrap.json # remove the old shrinkwrap file that locks the dependency versions
 npm install # install current versions being used
-npm install git://github.com/OSC/cloudcmd#v5.3.1-osc.20 --save # install the version you want
+npm install git://github.com/OSC/cloudcmd#v5.3.1-osc.25 --save # install the version you want
 npm shrinkwrap # re-write the npm shrinkwrap file
 ```
 
